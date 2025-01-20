@@ -1,9 +1,9 @@
-- [ ] Skill Rolls
-- [ ] Stat Rolls
-- [ ] Weapon Attack Rolls
 - [ ] Black ICE Actions and Stats
 - [ ] Death Saves
 - [ ] Demon Interface and Combat Number
 - [ ] Initiative and Facedown Rolls
 - [ ] Net Actions
 - [ ] Role Ability Rolls
+- [X] Skill Rolls
+- [X] Stat Rolls
+- [X] Weapon Attack Rolls
